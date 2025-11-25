@@ -1,0 +1,6 @@
+openai>=1.50.0
+sounddevice>=0.4.6
+numpy>=1.21.0
+scipy>=1.10.0
+jupyterlab>=4.0.0
+ipython>=8.0.0
